@@ -29,13 +29,15 @@
 
 ## 사용 예시
 ~~~
-Button btn;         
+Button btn;
+bool status;                        // 버튼의 상태를 저장하기 위한 변수
+         
 void setup() {
   Serial.begin(9600);               // 연결된 장치와 시리얼 통신 시작
   btn.attach(1);                    // SweetBoard의 1번 소켓에 모듈 연결
 }
-void loop() {
-  bool buttonStatus;                // 버튼의 상태를 저장하기 위한 변수
-  Serial.println(btn.getStatus());  // 버튼의 상태를 읽어 연결된 장치에 전송
+void loop() {        
+  status = btn.getStatus();        // 버튼의 상태를 저장하기 위한 변수
+  Serial.println(status);    // 버튼의 상태를 읽어 연결된 장치에 전송
 }
 ~~~
