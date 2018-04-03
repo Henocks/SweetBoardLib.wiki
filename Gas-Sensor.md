@@ -24,10 +24,10 @@ LPG, 프로판, 메테인, 알코올, 수소 등의 가스 누출이나 연기 �
 ## 사용 예시
 ~~~
 void setup(){
-  GasSensor gs = new GasSensor(A1); //SweetBoard의 Analog 1번 소켓에 모듈 연결
-  Serial.begin(9600);     //PC와 시리얼 통신 시작
+  GasSensor gs = new GasSensor(A1); //SweetBoard의 Analog 1번 소켓에 모듈 연결, 객체명은 gs로 설정
+  Serial.begin(9600);               //연결된 장치와 시리얼 통신 시작
 }
 void loop() {
-  Serial.println(gs.getValue());  //시리얼 통신으로 가스센서의 값을 읽어 보냄
+  Serial.println(gs.getValue());    //시리얼 통신으로 가스센서의 값을 읽어 보냄
 }
 ~~~
