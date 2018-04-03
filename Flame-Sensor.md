@@ -12,15 +12,15 @@
 * 기본 <br/>
 `FireSensor fr = new FireSensor(int pin);`
 
-### getFire()
-* 설명 : 화염 센서의 논리 값을 읽어옵니다.
-* 인자 : 없음(void)
-* 반환: 0, 1 (boolean)
-
 ### getValue()
 * 설명 : 화염 센서의 아날로그 값을 읽어옵니다.
 * 인자 : 없음(void)
 * 반환 : 0 ~ 1023 (unsigned int)
+
+### isFire(int value)
+* 설명 : 전달한 값을 기준으로 화염 감지 여부를 확인합니다.
+* 인자 : 화염 판단 기준값(int)
+* 반환: 0, 1 (boolean)
 
 ## 사용 예시
 ~~~
