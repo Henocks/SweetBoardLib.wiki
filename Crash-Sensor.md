@@ -18,12 +18,12 @@
 <br/>
 
 * 기본 : `(객체명).attach(디지털 소켓 번호);`
-* 예시 : `crs.attach(1);`
+* 예시 : `crs.attach(D1);`
 
 ### getStatus()
 * 설명 : Crash 센서의 디지털 센서값을 읽어옵니다. `void loop()` 내에 작성합니다.
 * 인자 : 없음(void)
-* 반환 : 0, 1 (bool)
+* 반환 : True/False (bool)
 <br/>
 
 * 기본 : `(객체명).getStatus();`
