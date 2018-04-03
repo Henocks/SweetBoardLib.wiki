@@ -7,10 +7,6 @@
 ### 이벤트 발생 블록 (Pebble)
 * 설명 : 온도 센서의 온도 값에 변동이 있을 경우 이벤트가 발생합니다.
 
-### 생성자
-* 기본 <br/>
-`TempSensor::TempSensor(int pin);`
-
 ### getTemp()
 * 설명 : 온도 센서의 온도 값을 읽어옵니다.
 * 인자 : 없음(void)
@@ -23,23 +19,20 @@
 
 ## 사용 예시
 ~~~
-void setup()
-{
-    Serial.begin(9600); // 보율을 9600으로 설정합니다.
+TempSensor tep;                   // tep라는 이름의 온도 센서 모듈 객체를 생성함
+float temp;                       // 온도 값을 임시 저장하기 위한 변수 생성
+int data;                         // 온도 센서의 아날로그 값을 임시 저장하기 위한 변수 생성
+
+void setup(){
+  tep.attach(A1);                  // SweetBoard의 아날로그 1번 소켓에 객체 연결
+  Serial.begin(9600);             // 연결된 장치와 시리얼 통신 시작
 }
 
-void loop()
-{ 
-    uint16_t val;
-    double dat;
-
-    val=analogRead(A0); // 온도 센서를 아날로그 0번 핀에 연결합니다.
-    dat = (double) val * (5/10.24); 
-
-    Serial.print("Temp:"); // 시리얼 모니터에 출력합니다.
-    Serial.print(dat);
-    Serial.println("C");
-
-    delay(500);
+void loop() {
+  temp = tep.getTemp();           // 온도 센서의 현재 온도 값을 읽어 temp 변수에 저장함
+  Serial.println(temp);           // temp 변수에 저장된 값을 시리얼 통신으로 보냄
+  
+  data = tep.getValue();          // 온도 센서의 아날로그 값을 읽어 data 변수에 저장함
+  Serial.println(data);           // data 변수에 저장된 값을 시리얼 통신으로 보냄
 }
 ~~~
