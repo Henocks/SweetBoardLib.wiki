@@ -35,8 +35,8 @@ LPG, 프로판, 메테인, 알코올, 수소 등의 가스 누출이나 연기 �
 * 반환 : 0 ~ 100 (unsigned int)
 <br/>
 
-* 기본 : `(객체명).getValue();`
-* 예시 : `gs.getValue();`
+* 기본 : `(객체명).getPercent();`
+* 예시 : `gs.getPercent();`
 
 
 ## 사용 예시
