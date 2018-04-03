@@ -8,8 +8,8 @@ LPG, 프로판, 메테인, 알코올, 수소 등의 가스 누출이나 연기 �
 * 설명 : 가스 센서의 퍼센트 값에 변동이 있을 경우 이벤트가 발생합니다.
 
 ### 생성자
-* 기본 : gasSensor gs = new gasSensor(int pin);
-* 인자 : 핀 번호(int)
+* 기본 <br/>
+`GasSensor gs = new GasSensor(int pin);`
 
 ### getValue()
 * 설명 : 가스 센서의 아날로그 값을 읽어옵니다.
