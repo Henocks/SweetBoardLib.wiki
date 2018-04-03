@@ -41,16 +41,16 @@ LPG, 프로판, 메테인, 알코올, 수소 등의 가스 누출이나 연기 �
 
 ## 사용 예시
 ~~~
-GasSensor gs;                     //gs라는 이름의 가스 센서 모듈 객체를 생성함
-int data;                         //임시 저장을 위한 변수를 생성함
+GasSensor gs;               //gs라는 이름의 가스 센서 모듈 객체를 생성함
+int data;                   //임시 저장을 위한 변수를 생성함
 
 void setup() {
-  gs.attach(A1);                   //SweetBoard의 Analog 1번 소켓에 객체 연결
-  Serial.begin(9600);             //연결된 장치와 시리얼 통신 시작
+  gs.attach(A1);            //SweetBoard의 Analog 1번 소켓에 객체 연결
+  Serial.begin(9600);       //연결된 장치와 시리얼 통신 시작
 }
 
 void loop() {
-  data = gs.getValue();           //가스 센서의 값을 읽어 data 변수에 저장함
-  Serial.println(data);           //data 변수에 저장된 값을 시리얼 통신으로 보냄
+  data = gs.getValue();     //가스 센서의 값을 읽어 data 변수에 저장함
+  Serial.println(data);     //data 변수에 저장된 값을 시리얼 통신으로 보냄
 }
 ~~~
