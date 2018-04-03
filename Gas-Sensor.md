@@ -44,8 +44,8 @@ LPG, 프로판, 메테인, 알코올, 수소 등의 가스 누출이나 연기 �
 GasSensor gs;                     //gs라는 이름의 가스 센서 모듈 객체를 생성함
 int data;                         //임시 저장을 위한 변수를 생성함
 
-void setup(){
-  gs.attach(A1)                   //SweetBoard의 Analog 1번 소켓에 객체 연결
+void setup() {
+  gs.attach(A1);                   //SweetBoard의 Analog 1번 소켓에 객체 연결
   Serial.begin(9600);             //연결된 장치와 시리얼 통신 시작
 }
 
