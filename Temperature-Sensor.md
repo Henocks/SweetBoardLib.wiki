@@ -41,8 +41,8 @@
 ## 사용 예시
 ~~~
 TempSensor tep;                   // tep라는 이름의 온도 센서 모듈 객체를 생성함
-float temp;                       // 온도 값을 임시 저장하기 위한 변수 생성
 int data;                         // 온도 센서의 아날로그 값을 임시 저장하기 위한 변수 생성
+float temp;                       // 온도 값을 임시 저장하기 위한 변수 생성
 
 void setup(){
   tep.attach(A1);                  // SweetBoard의 아날로그 1번 소켓에 객체 연결
@@ -50,10 +50,10 @@ void setup(){
 }
 
 void loop() {
-  temp = tep.getTemp();           // 온도 센서의 현재 온도 값을 읽어 temp 변수에 저장함
-  Serial.println(temp);           // temp 변수에 저장된 값을 시리얼 통신으로 보냄
-  
   data = tep.getValue();          // 온도 센서의 아날로그 값을 읽어 data 변수에 저장함
   Serial.println(data);           // data 변수에 저장된 값을 시리얼 통신으로 보냄
+
+  temp = tep.getTemp();           // 온도 센서의 현재 온도 값을 읽어 temp 변수에 저장함
+  Serial.println(temp);           // temp 변수에 저장된 값을 시리얼 통신으로 보냄
 }
 ~~~
