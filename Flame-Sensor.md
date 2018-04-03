@@ -33,7 +33,7 @@
 ### isFire(int value)
 * 설명 : 전달한 값을 기준으로 화염 감지 여부를 확인합니다. `void loop()` 내에 작성합니다.
 * 인자 : 0~1023 사이의 화염 판단 기준값(int)
-* 반환: 0, 1 (boolean)
+* 반환: true, false (boolean)
 <br/>
 
 * 기본 : `(객체명).isFire(기준값);`
