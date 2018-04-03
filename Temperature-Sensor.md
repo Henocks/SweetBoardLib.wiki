@@ -32,11 +32,14 @@ void loop()
 { 
     uint16_t val;
     double dat;
+
     val=analogRead(A0); // 온도 센서를 아날로그 0번 핀에 연결합니다.
     dat = (double) val * (5/10.24); 
-    Serial.print("Tep:"); // 시리얼 모니터에 출력합니다.
+
+    Serial.print("Temp:"); // 시리얼 모니터에 출력합니다.
     Serial.print(dat);
     Serial.println("C");
+
     delay(500);
 }
 ~~~
