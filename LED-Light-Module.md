@@ -13,7 +13,7 @@
 <br/>
 
 * 기본 : `(객체명).attach(디지털 소켓 번호);`
-* 예시 : `led.attach(1);`
+* 예시 : `led.attach(D1);`
 
 ### on()
 * 설명 : LED를 켭니다. `void loop()` 내에 작성합니다.
@@ -43,7 +43,7 @@
 * 예시 : `led.toggle();`
 
 ### blink(int duration)
-* 설명 : LED를 정해진 시간만큼 깜빡입니다. `void loop()` 내에 작성합니다.
+* 설명 : LED를 정해진 시간만큼 켰다 끕니다. `void loop()` 내에 작성합니다.
 * 인자 : duration(int)
 * 반환 : 없음(void)
 <br/>
