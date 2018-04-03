@@ -1,6 +1,5 @@
 ## 설명
-이 센서는 빛의 밀도를 감지하고 아날로그 전압 신호를 전송합니다.<br/>
-프로젝트에서 전압 레벨의 임계 값을 다른 단위로 설정할 수 있습니다.
+이 센서는 빛의 밀도를 감지하고 아날로그 전압 신호를 전송합니다.
 
 ## 프로그래밍
 
@@ -27,30 +26,30 @@
 <br/>
 
 * 기본 : `(객체명).getValue();`
-* 예시 : `gs.getValue();`
+* 예시 : `al.getValue();`
 
 ### getPercent()
-* 설명 : 가스 센서의 아날로그 센서값을 퍼센트로 읽어옵니다.
+* 설명 : 조도 센서의 아날로그 센서값을 퍼센트로 읽어옵니다.
 * 인자 : 없음(void)
 * 반환 : 0 ~ 100 (unsigned int)
 <br/>
 
 * 기본 : `(객체명).getPercent();`
-* 예시 : `gs.getPercent();`
+* 예시 : `al.getPercent();`
 
 
 ## 사용 예시
 ~~~
-GasSensor gs;                     //gs라는 이름의 가스 센서 모듈 객체를 생성함
+AmbientLightSensor al;            //al이라는 이름의 조도 센서 모듈 객체를 생성함
 int data;                         //임시 저장을 위한 변수를 생성함
 
 void setup() {
-  gs.attach(A1);                   //SweetBoard의 Analog 1번 소켓에 객체 연결
+  gs.attach(A1);                  //SweetBoard의 Analog 1번 소켓에 객체 연결
   Serial.begin(9600);             //연결된 장치와 시리얼 통신 시작
 }
 
 void loop() {
-  data = gs.getValue();           //가스 센서의 값을 읽어 data 변수에 저장함
+  data = al.getValue();           //조도 센서의 값을 읽어 data 변수에 저장함
   Serial.println(data);           //data 변수에 저장된 값을 시리얼 통신으로 보냄
 }
 ~~~
