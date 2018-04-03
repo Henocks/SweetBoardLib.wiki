@@ -64,7 +64,7 @@
 ~~~
 LED led;          // LED 객체명 led
 void setup() {
-  led.attach(1);  // SweetBoard의 1번 소켓에 LED 모듈을 장착함
+  led.attach(D1);  // SweetBoard의 1번 소켓에 LED 모듈을 장착함
 }
 void loop() {
   led.on();       // LED를 켬
