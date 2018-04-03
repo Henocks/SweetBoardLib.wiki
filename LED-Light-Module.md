@@ -2,40 +2,56 @@
 제어에 따라 빛을 내는 단색의 LED 모듈입니다.
 
 ## 프로그래밍
-### 생성자
-* 기본 <br/>
-`LED led = new LED(int num);`
+### 모듈 객체의 생성
+* 기본 : `LED (객체명);`
+* 예시 : `LED led;`
+
+### 모듈 객체의 연결
+* 기본 : `(객체명).attach(디지털 소켓 번호);`
+* 예시 : `led.attach(1);`
 
 ### on()
 * 설명 : LED를 켭니다.
 * 인자 : 없음(void)
 * 반환 : 없음(void)
 
+* 기본 : `(객체명).on();`
+* 예시 : `led.on();`
+
 ### on()
 * 설명 : LED를 끕니다.
 * 인자 : 없음(void)
 * 반환 : 없음(void)
+
+* 기본 : `(객체명).off();`
+* 예시 : `led.off();`
 
 ### change()
 * 설명 : LED의 상태를 반전합니다.
 * 인자 : 없음(void)
 * 반환 : 없음(void)
 
+* 기본 : `(객체명).change();`
+* 예시 : `led.change();`
+
 ### getStatus()
 * 설명 : LED의 상태를 반환합니다.
 * 인자 : 없음(void)
 * 반환 : True/False (bool)
 
+* 기본 : `(객체명).getStatus();`
+* 예시 : `led.getStatus();`
+
 ## 사용 예시
 ~~~
-LED led = new LED(1);  // SweetBoard의 1번 소켓에 LED 모듈을 장착함
+LED led;          // LED 객체명 led
 void setup() {
-  
+  led.attach(1);  // SweetBoard의 1번 소켓에 LED 모듈을 장착함
 }
 void loop() {
-  led.on();  // LED를 켬
-  delay(500);  // 500ms 기다림
-  led.off();  // LED를 끔
-  delay(500);  // 500ms 기다림
+  led.on();       // LED를 켬
+  delay(500);     // 500ms 기다림
+  led.off();      // LED를 끔
+  delay(500);     // 500ms 기다림
 }
 ~~~
