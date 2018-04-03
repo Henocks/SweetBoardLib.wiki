@@ -36,12 +36,12 @@ PIRSensor pir;                    //pir라는 이름의 인체 감지 센서 모
 int data;                         //임시 저장을 위한 변수를 생성함
 
 void setup() {
-  gs.attach(D1);                  //SweetBoard의 Digital 1번 소켓에 객체 연결
+  pir.attach(D1);                  //SweetBoard의 Digital 1번 소켓에 객체 연결
   Serial.begin(9600);             //연결된 장치와 시리얼 통신 시작
 }
 
 void loop() {
-  data = gs.getValue();           //인체 감지 센서의 값을 읽어 data 변수에 저장함
+  data = pir.getValue();           //인체 감지 센서의 값을 읽어 data 변수에 저장함
   Serial.println(data);           //data 변수에 저장된 값을 시리얼 통신으로 보냄
 }
 ~~~
