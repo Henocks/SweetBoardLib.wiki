@@ -16,7 +16,7 @@
 * 예시 : `led.attach(1);`
 
 ### on()
-* 설명 : LED를 켭니다.
+* 설명 : LED를 켭니다. `void loop()` 내에 작성합니다.
 * 인자 : 없음(void)
 * 반환 : 없음(void)
 <br/>
@@ -25,7 +25,7 @@
 * 예시 : `led.on();`
 
 ### on()
-* 설명 : LED를 끕니다.
+* 설명 : LED를 끕니다. `void loop()` 내에 작성합니다.
 * 인자 : 없음(void)
 * 반환 : 없음(void)
 <br/>
@@ -34,7 +34,7 @@
 * 예시 : `led.off();`
 
 ### change()
-* 설명 : LED의 상태를 반전합니다.
+* 설명 : LED의 상태를 반전합니다. `void loop()` 내에 작성합니다.
 * 인자 : 없음(void)
 * 반환 : 없음(void)
 <br/>
@@ -43,7 +43,7 @@
 * 예시 : `led.change();`
 
 ### getStatus()
-* 설명 : LED의 상태를 반환합니다.
+* 설명 : LED의 상태를 반환합니다. `void loop()` 내에 작성합니다.
 * 인자 : 없음(void)
 * 반환 : True/False (bool)
 <br/>
