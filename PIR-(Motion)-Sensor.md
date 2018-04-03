@@ -24,7 +24,7 @@
 ### getStatus()
 * 설명 : 인체 감지 센서의 센서값을 읽어옵니다.
 * 인자 : 없음(void)
-* 반환 : 0, 1 (boolean)
+* 반환 : true, false (boolean)
 <br/>
 
 * 기본 : `(객체명).getStatus();`
