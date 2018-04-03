@@ -16,7 +16,7 @@
 <br/>
 
 * 기본 : `(객체명).attach(디지털 소켓 번호);`
-* 예시 : `btn.attach(1);`
+* 예시 : `btn.attach(D1);`
 
 ### getStatus()
 * 설명 : 버튼의 상태를 읽습니다. `void loop()` 내에 작성합니다.
@@ -33,11 +33,11 @@ Button btn;
 bool status;                        // 버튼의 상태를 저장하기 위한 변수
          
 void setup() {
-  btn.attach(D1);                    // SweetBoard의 1번 소켓에 모듈 연결
+  btn.attach(D1);                   // SweetBoard의 1번 소켓에 모듈 연결
   Serial.begin(9600);               // 연결된 장치와 시리얼 통신 시작
 }
 void loop() {        
-  status = btn.getStatus();        // 버튼의 상태를 저장하기 위한 변수
-  Serial.println(status);    // 버튼의 상태를 읽어 연결된 장치에 전송
+  status = btn.getStatus();         // 버튼의 상태를 저장하기 위한 변수
+  Serial.println(status);           // 버튼의 상태를 읽어 연결된 장치에 전송
 }
 ~~~
