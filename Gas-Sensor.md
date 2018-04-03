@@ -51,6 +51,6 @@ void setup() {
 
 void loop() {
   data = gs.getValue();           //가스 센서의 값을 읽어 data 변수에 저장함
-  Serial.println(data);  //data 변수에 저장된 값을 시리얼 통신으로 보냄
+  Serial.println(data);           //data 변수에 저장된 값을 시리얼 통신으로 보냄
 }
 ~~~
