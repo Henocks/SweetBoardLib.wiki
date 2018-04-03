@@ -24,7 +24,7 @@
 * 기본 : `(객체명).on();`
 * 예시 : `led.on();`
 
-### on()
+### off()
 * 설명 : LED를 끕니다. `void loop()` 내에 작성합니다.
 * 인자 : 없음(void)
 * 반환 : 없음(void)
@@ -33,14 +33,23 @@
 * 기본 : `(객체명).off();`
 * 예시 : `led.off();`
 
-### change()
+### toggle()
 * 설명 : LED의 상태를 반전합니다. `void loop()` 내에 작성합니다.
 * 인자 : 없음(void)
 * 반환 : 없음(void)
 <br/>
 
-* 기본 : `(객체명).change();`
-* 예시 : `led.change();`
+* 기본 : `(객체명).toggle();`
+* 예시 : `led.toggle();`
+
+### blink(int duration)
+* 설명 : LED를 정해진 시간만큼 깜빡입니다. `void loop()` 내에 작성합니다.
+* 인자 : duration(int)
+* 반환 : 없음(void)
+<br/>
+
+* 기본 : `(객체명).blink(시간);`
+* 예시 : `led.blink(10);`
 
 ### getStatus()
 * 설명 : LED의 상태를 반환합니다. `void loop()` 내에 작성합니다.
