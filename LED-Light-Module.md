@@ -8,22 +8,22 @@
 
 ### on()
 * 설명 : LED를 켭니다.
-* 인자 : 없음 (void)
-* 반환 : 없음 (void)
+* 인자 : 없음(void)
+* 반환 : 없음(void)
 
 ### on()
 * 설명 : LED를 끕니다.
-* 인자 : 없음 (void)
-* 반환 : 없음 (void)
+* 인자 : 없음(void)
+* 반환 : 없음(void)
 
 ### change()
 * 설명 : LED의 상태를 반전합니다.
-* 인자 : 없음 (void)
-* 반환 : 없음 (void)
+* 인자 : 없음(void)
+* 반환 : 없음(void)
 
 ### getStatus()
 * 설명 : LED의 상태를 반환합니다.
-* 인자 : 없음 (void)
+* 인자 : 없음(void)
 * 반환 : True/False (bool)
 
 ## 사용 예시
