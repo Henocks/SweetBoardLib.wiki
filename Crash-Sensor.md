@@ -35,11 +35,11 @@ CrashSensor crs;
 bool status;                          // Crash 센서의 상태를 저장하기 위한 변수
          
 void setup() {
-  crs.attach(D1);                      // SweetBoard의 1번 소켓에 모듈 연결
+  crs.attach(D1);                     // SweetBoard의 1번 소켓에 모듈 연결
   Serial.begin(9600);                 // 연결된 장치와 시리얼 통신 시작
 }
 void loop() {
   status = crs.getStatus();
-  Serial.println(crashStatus);        // 버튼의 상태를 읽어 연결된 장치에 전송
+  Serial.println(status);             // 버튼의 상태를 읽어 연결된 장치에 전송
 }
 ~~~
